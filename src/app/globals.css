@@ -521,8 +521,7 @@ a {
 }
 
 .experience-row h3,
-.blog-row h3,
-.resource-card h3 {
+.project-row h3 {
   margin: 0;
   font-size: 18px;
   line-height: 1.2;
@@ -531,8 +530,7 @@ a {
 }
 
 .experience-row p,
-.blog-row p,
-.resource-card p,
+.project-row p,
 .page-intro,
 .resume-copy {
   color: var(--muted);
@@ -579,75 +577,26 @@ a {
   background: var(--green);
 }
 
-.center-action {
-  display: flex;
-  justify-content: center;
-  margin-top: 22px;
-}
-
-.outline-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 36px;
-  padding: 6px 12px;
-  border: 1px solid var(--border-strong);
-  border-radius: 8px;
-  background: var(--surface);
-  color: var(--foreground);
-  font-size: 14px;
-  font-weight: 540;
-  transition:
-    background 140ms ease,
-    border-color 140ms ease,
-    transform 140ms ease;
-}
-
-.outline-button:hover {
-  background: var(--soft);
-  border-color: var(--muted);
-  transform: translateY(-1px);
-}
-
-.blog-list {
+.project-list {
   display: grid;
   gap: 26px;
 }
 
-.blog-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 22px;
-}
-
-.blog-row h3 {
-  font-size: 18px;
-}
-
-.blog-row h3 a:hover,
-.blog-row h2 a:hover {
+.project-row h3 a:hover {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
-.blog-row p {
-  margin: 4px 0 7px;
+.project-row p {
+  margin: 4px 0 0;
   font-size: 15px;
 }
 
-.blog-date {
-  display: flex;
-  align-items: center;
-  gap: 7px;
+.project-meta {
+  margin-top: 7px;
   color: var(--muted);
   font-size: 13px;
-}
-
-.blog-date svg {
-  width: 14px;
-  height: 14px;
 }
 
 .read-more {
@@ -666,46 +615,6 @@ a {
 .read-more svg {
   width: 15px;
   height: 15px;
-}
-
-.cards-section {
-  margin-top: 42px;
-}
-
-.resource-list {
-  display: grid;
-  gap: 9px;
-}
-
-.resource-card {
-  display: block;
-  padding: 12px 13px 11px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--surface);
-  transition:
-    border-color 140ms ease,
-    transform 140ms ease,
-    background 140ms ease;
-}
-
-.resource-card:hover {
-  border-color: var(--muted);
-  background: var(--soft);
-  transform: translateY(-1px);
-}
-
-.resource-card h3 {
-  font-size: 16px;
-}
-
-.resource-card p {
-  margin: 3px 0 0;
-  font-size: 14px;
-}
-
-.personal-section {
-  margin-top: 40px;
 }
 
 .quote-card {
@@ -1019,20 +928,21 @@ button.social-square {
   cursor: default;
 }
 
-.full-blog-list {
+.full-project-list {
   gap: 30px;
 }
 
-.full-blog-list .blog-row {
+.full-project-list .project-row {
   padding-bottom: 28px;
   border-bottom: 1px solid var(--border);
+  scroll-margin-top: 96px;
 }
 
-.full-blog-list .blog-row:last-child {
+.full-project-list .project-row:last-child {
   border-bottom: 0;
 }
 
-.full-blog-list h2 {
+.full-project-list h2 {
   margin: 0;
   font-size: 21px;
   letter-spacing: -0.02em;
@@ -1536,8 +1446,7 @@ button.social-square {
   }
 
   .experience-row h3,
-  .blog-row h3,
-  .resource-card h3 {
+  .project-row h3 {
     font-size: 18.25px;
   }
 
@@ -1562,47 +1471,22 @@ button.social-square {
     height: 7.1px;
   }
 
-  .center-action {
-    margin-top: 22.5px;
-  }
-
-  .outline-button {
-    min-height: 35.5px;
-    padding: 6.1px 12.25px;
-    border-radius: 8.1px;
-    font-size: 14.25px;
-  }
-
-  .blog-list {
+  .project-list {
     gap: 26.5px;
   }
 
-  .blog-row {
-    gap: 22.5px;
-  }
-
-  .blog-row h3 {
-    font-size: 18.25px;
-  }
-
-  .blog-row h3 a:hover,
-  .blog-row h2 a:hover {
+  .project-row h3 a:hover {
     text-underline-offset: 3.1px;
   }
 
-  .blog-row p {
-    margin: 4.1px 0 7.1px;
+  .project-row p {
+    margin-top: 4.1px;
     font-size: 15.25px;
   }
 
-  .blog-date {
-    gap: 7.1px;
+  .project-meta {
+    margin-top: 7.1px;
     font-size: 13.25px;
-  }
-
-  .blog-date svg {
-    width: 14.25px;
-    height: 14.25px;
   }
 
   .read-more {
@@ -1613,32 +1497,6 @@ button.social-square {
   .read-more svg {
     width: 15.25px;
     height: 15.25px;
-  }
-
-  .cards-section {
-    margin-top: 41.5px;
-  }
-
-  .resource-list {
-    gap: 9.1px;
-  }
-
-  .resource-card {
-    padding: 12.25px 13.25px 11.25px;
-    border-radius: 10.25px;
-  }
-
-  .resource-card h3 {
-    font-size: 16.25px;
-  }
-
-  .resource-card p {
-    margin: 3.1px 0 0;
-    font-size: 14.25px;
-  }
-
-  .personal-section {
-    margin-top: 39.5px;
   }
 
   .quote-card {
@@ -1809,15 +1667,15 @@ button.social-square {
     margin: 9.1px 0 18.25px;
   }
 
-  .full-blog-list {
+  .full-project-list {
     gap: 29.5px;
   }
 
-  .full-blog-list .blog-row {
+  .full-project-list .project-row {
     padding-bottom: 28.5px;
   }
 
-  .full-blog-list h2 {
+  .full-project-list h2 {
     font-size: 21.5px;
   }
 
@@ -1986,43 +1844,26 @@ button.social-square {
     text-wrap: balance;
   }
 
-  .center-action {
-    margin-top: 30px;
-  }
-
-  .outline-button {
-    min-height: 43px;
-    padding: 8px 13px;
-    border-radius: 9px;
-    font-size: 16px;
-  }
-
-  .blog-section {
+  .projects-section {
     margin-top: 68px;
   }
 
-  .blog-list {
+  .project-list {
     gap: 38px;
   }
 
-  .blog-row {
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: end;
-    gap: 10px;
-  }
-
-  .blog-row h3 {
+  .project-row h3 {
     font-size: 22px;
   }
 
-  .blog-row p {
+  .project-row p {
     margin-top: 6px;
-    margin-bottom: 13px;
     font-size: 16px;
     line-height: 1.45;
   }
 
-  .blog-date {
+  .project-meta {
+    margin-top: 13px;
     font-size: 14px;
   }
 
@@ -2035,32 +1876,6 @@ button.social-square {
   .read-more svg {
     width: 18px;
     height: 18px;
-  }
-
-  .cards-section {
-    margin-top: 66px;
-  }
-
-  .resource-list {
-    gap: 10px;
-  }
-
-  .resource-card {
-    padding: 15px 15px 14px;
-    border-radius: 11px;
-  }
-
-  .resource-card h3 {
-    font-size: 20px;
-  }
-
-  .resource-card p {
-    margin-top: 4px;
-    font-size: 15px;
-  }
-
-  .personal-section {
-    margin-top: 56px;
   }
 
   .quote-card {
@@ -2152,11 +1967,11 @@ button.social-square {
     font-size: 24px;
   }
 
-  .full-blog-list .blog-row {
+  .full-project-list .project-row {
     padding-bottom: 30px;
   }
 
-  .full-blog-list h2 {
+  .full-project-list h2 {
     font-size: 23px;
   }
   .resume-heading h1 {
@@ -2324,10 +2139,6 @@ button.social-square {
 
   .experience-row p {
     font-size: 15px;
-  }
-
-  .blog-row {
-    grid-template-columns: 1fr;
   }
 
   .read-more {

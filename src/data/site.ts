@@ -20,19 +20,6 @@ export type WorkExperienceDetail = ExperienceItem & {
   highlights: string[];
 };
 
-export type BlogItem = {
-  title: string;
-  description: string;
-  date: string;
-  href: string;
-};
-
-export type ResourceCard = {
-  title: string;
-  description: string;
-  href: string;
-};
-
 export const site = {
   name: "Anubhab Roy Chowdhury",
   shortName: "Anubhab",
@@ -83,71 +70,15 @@ export const site = {
       location: "Bangalore, India (Remote)",
     },
   ] satisfies ExperienceItem[],
-  blogs: [
-    {
-      title: "A product note worth sharing",
-      description:
-        "A compact place for observations, experiments, and things I am learning.",
-      date: "Coming soon",
-      href: "/blog",
-    },
-    {
-      title: "How I think about messy problems",
-      description:
-        "From ambiguity to a smaller, testable problem worth solving.",
-      date: "Coming soon",
-      href: "/blog",
-    },
-    {
-      title: "Building, breaking, learning",
-      description:
-        "Notes from making products and prototypes with code and AI.",
-      date: "Coming soon",
-      href: "/blog",
-    },
-  ] satisfies BlogItem[],
-  development: [
-    {
-      title: "Gears",
-      description:
-        "Tools, devices, software, and systems I use to get work done.",
-      href: "#",
-    },
-    {
-      title: "Setup",
-      description:
-        "My working setup, apps, workflows, and small quality-of-life tweaks.",
-      href: "#",
-    },
-    {
-      title: "Notes",
-      description:
-        "Technical notes, product frameworks, snippets, and things worth keeping.",
-      href: "#",
-    },
-  ] satisfies ResourceCard[],
-  personal: [
-    {
-      title: "Books",
-      description:
-        "Books that have influenced how I think, work, and see people.",
-      href: "#",
-    },
-    {
-      title: "Movies",
-      description:
-        "Films and shows I keep returning to, recommending, or thinking about.",
-      href: "#",
-    },
-  ] satisfies ResourceCard[],
   quote: {
     text: "You have a right to perform your prescribed duty, but you are not entitled to the fruits of actions.",
     source: "Bhagavad Gita",
   },
 };
 
-export const workItems = [
+export const projects = [
   {
+    slug: "emergency-mode",
     kicker: "Product case study",
     title: "Emergency Mode for digital healthcare",
     description:
@@ -155,6 +86,7 @@ export const workItems = [
     status: "Drafting",
   },
   {
+    slug: "super-pins",
     kicker: "Product experiment",
     title: "Super Pins",
     description:
@@ -162,6 +94,7 @@ export const workItems = [
     status: "Exploring",
   },
   {
+    slug: "splitbot",
     kicker: "AI prototype",
     title: "Splitbot",
     description:
@@ -169,18 +102,6 @@ export const workItems = [
     status: "Prototype",
   },
 ];
-
-export const allBlogItems = [
-  ...site.blogs,
-  {
-    title: "Why a portfolio should feel like a person, not a résumé",
-    description:
-      "A note about mixing product work, code, taste, media, and personal interests in one place.",
-    date: "Idea",
-    href: "#",
-  },
-];
-
 
 export const workExperienceDetails: WorkExperienceDetail[] = [
   {

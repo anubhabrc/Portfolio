@@ -30,7 +30,7 @@ Then open `http://localhost:3000`.
 
 `src/data/site.ts`
 
-Change the name, headline, bio, email, social links, experience, homepage blog entries, Development / Personal cards, quote, and work/case-study cards.
+Change the name, headline, bio, email, social links, experience, projects, and quote.
 
 ### 2. Homepage structure
 
@@ -56,11 +56,10 @@ Contains the light-only visual system, responsive layout, cards, sticky nav, ani
 
 Replace `public/resume.pdf` whenever the resume changes; the page does not need to be rewritten.
 
-### 6. Work / case studies
+### 6. Work and projects
 
-`src/app/work/page.tsx`
-
-This stays deliberately mixed rather than being a strictly engineering-project page, so it can evolve naturally into a product portfolio.
+- `src/app/work/page.tsx` shows work experience.
+- `src/app/projects/page.tsx` shows product case studies, experiments, and prototypes.
 
 
 ## Desktop ~99% calibration
@@ -83,15 +82,13 @@ The desktop build includes a dedicated calibration block in `src/app/globals.css
 - email copy interaction
 - animated Oneko pixel cat that follows the cursor
 - embedded PDF resume viewer
-- Work, Blog and Resume routes
+- Work, Projects and Resume routes
 
 ## Suggested next steps
 
 1. Replace placeholder social URLs.
 2. Refine the homepage bio and experience entries.
-3. Replace starter work cards with real projects and product case studies.
-4. Add dedicated case-study routes such as `/work/emergency-mode`.
-5. Build out individual Books, Movies, Setup and Gears pages only when there is enough content to justify them.
+3. Expand project summaries into case studies as the work develops.
 
 ## Attribution
 

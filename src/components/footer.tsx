@@ -6,7 +6,7 @@ import CopyEmail from "./copy-email";
 const nav = [
   ["Home", "/"],
   ["Work", "/work"],
-  ["Blog", "/blog"],
+  ["Projects", "/projects"],
   ["Resume", "/resume"],
 ] as const;
 

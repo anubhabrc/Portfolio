@@ -2,7 +2,6 @@ import type { ComponentProps } from "react";
 
 import {
   RiArrowRightLine,
-  RiCalendarLine,
   RiCircleLine,
   RiDownloadLine,
   RiFileCopyLine,
@@ -29,10 +28,6 @@ export function CopyIcon(props: IconProps) {
 
 export function LocationIcon(props: IconProps) {
   return <RiMapPinLine aria-hidden="true" {...props} />;
-}
-
-export function CalendarIcon(props: IconProps) {
-  return <RiCalendarLine aria-hidden="true" {...props} />;
 }
 
 export function ArrowRightIcon(props: IconProps) {
