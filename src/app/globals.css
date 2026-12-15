@@ -717,7 +717,7 @@ a {
 
 .footer-columns {
   display: grid;
-  grid-template-columns: 1.6fr 0.9fr;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 56px;
 }
 
@@ -744,8 +744,8 @@ a {
 }
 
 .footer-socials {
-  display: grid;
-  grid-template-columns: repeat(4, 36px);
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -1591,7 +1591,6 @@ button.social-square {
   }
 
   .footer-socials {
-    grid-template-columns: repeat(4, 35.5px);
     gap: 8.1px;
   }
 
@@ -1982,8 +1981,6 @@ button.social-square {
   }
 
   .footer-socials {
-    display: flex;
-    flex-wrap: wrap;
     gap: 9px;
   }
 
