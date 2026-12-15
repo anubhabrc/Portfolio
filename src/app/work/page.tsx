@@ -46,8 +46,8 @@ export default function WorkPage() {
               <div className="work-experience-divider" />
 
               <div className="work-detail-block">
-                <h3>Technologies &amp; Tools</h3>
-                <div className="tech-badges" aria-label={`Technologies used at ${item.company}`}>
+                <h3>Tools &amp; Tech</h3>
+                <div className="tech-badges" aria-label={`Tools and tech used at ${item.company}`}>
                   {item.technologies.map((tech) => (
                     <TechBadge key={tech.name} {...tech} />
                   ))}
