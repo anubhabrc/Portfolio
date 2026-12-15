@@ -144,7 +144,7 @@ export default function Home() {
                       {project.title}
                     </Link>
                   </h3>
-                  <p>{project.description}</p>
+                  <p>{project.summary}</p>
                   <div className="project-meta">
                     <FolderIcon />
                     <span>{project.kicker} · {project.status}</span>

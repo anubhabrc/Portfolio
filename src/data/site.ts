@@ -81,6 +81,7 @@ export const projects = [
     slug: "emergency-mode",
     kicker: "Product case study",
     title: "Emergency Mode for digital healthcare",
+    summary: "A healthcare case study on ambulance dispatch and hospital readiness.",
     description:
       "A future-facing case study on ambulance discovery, dispatch, patient context, hospital readiness, and the journey after admission.",
     status: "Drafting",
@@ -89,6 +90,7 @@ export const projects = [
     slug: "super-pins",
     kicker: "Product experiment",
     title: "Super Pins",
+    summary: "A visual moodboard concept for collecting expressive stickers and inspiration.",
     description:
       "A visual moodboard concept built around expressive stickers, aesthetics, collections, and future social integrations.",
     status: "Exploring",
@@ -97,6 +99,7 @@ export const projects = [
     slug: "splitbot",
     kicker: "AI prototype",
     title: "Splitbot",
+    summary: "An AI prototype for splitting shared expenses through natural conversation.",
     description:
       "A conversational expense-splitting prototype and a sandbox for experimenting with AI-first interaction patterns.",
     status: "Prototype",
