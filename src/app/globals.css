@@ -1079,7 +1079,7 @@ button.social-square {
 
 .work-experience-list {
   display: grid;
-  gap: 48px;
+  gap: 56px;
 }
 
 .work-experience-item {
@@ -2080,7 +2080,7 @@ button.social-square {
   }
 
   .work-experience-list {
-    gap: 56px;
+    gap: 64px;
   }
 
   .work-experience-header {
