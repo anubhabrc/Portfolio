@@ -91,18 +91,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="experience" className="section-block">
-        <div className="section-heading-row">
-          <h2>Experience</h2>
-          <Link
-            className="read-more section-heading-link"
-            href="/work"
-            data-sound="interaction.tap"
-            data-sound-volume="0.95"
-          >
-            View more <ArrowRightIcon />
-          </Link>
-        </div>
+      <section id="experience" className="section-block" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
         <div className="experience-list">
           {site.experience.map((item) => (
             <article
@@ -127,6 +117,16 @@ export default function Home() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="section-action">
+          <Link
+            className="outline-button"
+            href="/work"
+            data-sound="interaction.tap"
+            data-sound-volume="0.95"
+          >
+            Show all work experiences
+          </Link>
         </div>
       </section>
 
@@ -162,6 +162,11 @@ export default function Home() {
               </article>
             );
           })}
+        </div>
+        <div className="section-action">
+          <Link className="outline-button" href="/projects" data-sound="interaction.tap">
+            Show all projects
+          </Link>
         </div>
       </section>
 
