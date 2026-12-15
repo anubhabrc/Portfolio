@@ -582,6 +582,13 @@ a {
   gap: 26px;
 }
 
+.project-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+}
+
 .project-row h3 a:hover {
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -597,6 +604,18 @@ a {
   margin-top: 7px;
   color: var(--muted);
   font-size: 13px;
+}
+
+.project-preview .project-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.project-preview .project-meta svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
 }
 
 .read-more {
@@ -1475,6 +1494,10 @@ button.social-square {
     gap: 26.5px;
   }
 
+  .project-preview {
+    gap: 22.5px;
+  }
+
   .project-row h3 a:hover {
     text-underline-offset: 3.1px;
   }
@@ -1487,6 +1510,15 @@ button.social-square {
   .project-meta {
     margin-top: 7.1px;
     font-size: 13.25px;
+  }
+
+  .project-preview .project-meta {
+    gap: 7.1px;
+  }
+
+  .project-preview .project-meta svg {
+    width: 14.25px;
+    height: 14.25px;
   }
 
   .read-more {
@@ -1852,6 +1884,11 @@ button.social-square {
     gap: 38px;
   }
 
+  .project-preview {
+    align-items: end;
+    gap: 10px;
+  }
+
   .project-row h3 {
     font-size: 22px;
   }
@@ -2139,6 +2176,10 @@ button.social-square {
 
   .experience-row p {
     font-size: 15px;
+  }
+
+  .project-preview {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .read-more {

@@ -4,6 +4,7 @@ import { projects, site } from "@/data/site";
 import {
   ArrowRightIcon,
   DownloadIcon,
+  FolderIcon,
   LocationIcon,
   SocialIcon,
 } from "./icons";
@@ -132,20 +133,35 @@ export default function Home() {
       <section className="section-block projects-section" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Projects</h2>
         <div className="project-list">
-          {projects.map((project) => (
-            <article className="project-row" key={project.slug}>
-              <h3>
+          {projects.map((project) => {
+            const href = `/projects#${project.slug}`;
+
+            return (
+              <article className="project-row project-preview" key={project.slug}>
+                <div>
+                  <h3>
+                    <Link href={href} data-sound="interaction.tap" data-sound-volume="0.85">
+                      {project.title}
+                    </Link>
+                  </h3>
+                  <p>{project.description}</p>
+                  <div className="project-meta">
+                    <FolderIcon />
+                    <span>{project.kicker} · {project.status}</span>
+                  </div>
+                </div>
                 <Link
-                  href={`/projects#${project.slug}`}
+                  className="read-more"
+                  href={href}
+                  aria-label={`Read more about ${project.title}`}
                   data-sound="interaction.tap"
-                  data-sound-volume="0.85"
+                  data-sound-volume="0.95"
                 >
-                  {project.title}
+                  Read more <ArrowRightIcon />
                 </Link>
-              </h3>
-              <p>{project.description}</p>
-            </article>
-          ))}
+              </article>
+            );
+          })}
         </div>
       </section>
 

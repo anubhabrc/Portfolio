@@ -5,6 +5,7 @@ import {
   RiCircleLine,
   RiDownloadLine,
   RiFileCopyLine,
+  RiFolder3Line,
   RiLinkedinBoxFill,
   RiMailLine,
   RiMapPinLine,
@@ -28,6 +29,10 @@ export function CopyIcon(props: IconProps) {
 
 export function LocationIcon(props: IconProps) {
   return <RiMapPinLine aria-hidden="true" {...props} />;
+}
+
+export function FolderIcon(props: IconProps) {
+  return <RiFolder3Line aria-hidden="true" {...props} />;
 }
 
 export function ArrowRightIcon(props: IconProps) {
