@@ -15,9 +15,16 @@ export type WorkTechnology = {
   markColor?: string;
 };
 
+type WorkHighlight = string | {
+  beforeLink: string;
+  linkLabel: string;
+  linkHref: string;
+  afterLink: string;
+};
+
 export type WorkExperienceDetail = ExperienceItem & {
   technologies: WorkTechnology[];
-  highlights: string[];
+  highlights: WorkHighlight[];
 };
 
 export const site = {
@@ -124,10 +131,15 @@ export const workExperienceDetails: WorkExperienceDetail[] = [
       { name: "REST APIs", mark: "API", color: "#F97316" },
     ],
     highlights: [
-      "Led frontend delivery for NSDL's unified FPI–FVCI platform, building multi-step registration flows, role-based dashboards, validations, and digital-signing journeys.",
-      "Worked across maker-checker workflows, renewal and transaction-upload modules, submit-preview flows, master-data mapping, and complex nested form states.",
-      "Improved one critical frontend process from roughly three minutes to about three seconds by reworking the implementation and data flow.",
-      "Worked directly with backend teams, senior managers, and client stakeholders while taking ownership of frontend execution and issue resolution.",
+      {
+        beforeLink: "Led a 3-person team to deliver NSDL’s unified FPI-FVCI investor registration platform (",
+        linkLabel: "fpi.nsdl.com",
+        linkHref: "http://fpi.nsdl.com",
+        afterLink: "), used by 12k+ foreign investors, revamping their legacy portal.",
+      },
+      "Drove product execution from requirement discussions through production delivery, translating business requirements into implementation plans and aligning client/vendor engineering, testing and business stakeholders.",
+      "Owned UI/UX decisions for roughly 70% of screens, extending the supplied design language (for a few key pages) across forms, dialogs, reports, and entire workflows.",
+      "Oversaw delivery of core features including multi-step forms, role-based access control and audit trails, while contributing hands-on frontend development across form pages like Annexure and modules including Exemption, Renewal and User Management.",
     ],
   },
   {

@@ -1193,6 +1193,12 @@ button.social-square {
   line-height: 1.42;
 }
 
+.work-done-block a {
+  color: var(--muted-strong);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .work-done-block li::before {
   content: "▪";
   position: absolute;

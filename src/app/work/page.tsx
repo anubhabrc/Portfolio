@@ -57,9 +57,19 @@ export default function WorkPage() {
               <div className="work-detail-block work-done-block">
                 <h3>What I&apos;ve done</h3>
                 <ul>
-                  {item.highlights.map((highlight) => (
-                    <li key={highlight}>{highlight}</li>
-                  ))}
+                  {item.highlights.map((highlight) => {
+                    if (typeof highlight === 'string') {
+                      return <li key={highlight}>{highlight}</li>;
+                    }
+
+                    return (
+                      <li key={highlight.beforeLink}>
+                        {highlight.beforeLink}
+                        <a href={highlight.linkHref}>{highlight.linkLabel}</a>
+                        {highlight.afterLink}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </article>
