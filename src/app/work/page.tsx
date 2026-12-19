@@ -46,8 +46,8 @@ export default function WorkPage() {
               <div className="work-experience-divider" />
 
               <div className="work-detail-block">
-                <h3>Technologies &amp; Tools</h3>
-                <div className="tech-badges" aria-label={`Technologies used at ${item.company}`}>
+                <h3>Tools &amp; Tech</h3>
+                <div className="tech-badges" aria-label={`Tools and tech used at ${item.company}`}>
                   {item.technologies.map((tech) => (
                     <TechBadge key={tech.name} {...tech} />
                   ))}
@@ -57,9 +57,19 @@ export default function WorkPage() {
               <div className="work-detail-block work-done-block">
                 <h3>What I&apos;ve done</h3>
                 <ul>
-                  {item.highlights.map((highlight) => (
-                    <li key={highlight}>{highlight}</li>
-                  ))}
+                  {item.highlights.map((highlight) => {
+                    if (typeof highlight === 'string') {
+                      return <li key={highlight}>{highlight}</li>;
+                    }
+
+                    return (
+                      <li key={highlight.beforeLink}>
+                        {highlight.beforeLink}
+                        <a href={highlight.linkHref}>{highlight.linkLabel}</a>
+                        {highlight.afterLink}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </article>

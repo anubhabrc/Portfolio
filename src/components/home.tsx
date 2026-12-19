@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { site } from "@/data/site";
+import { projects, site } from "@/data/site";
 import {
   ArrowRightIcon,
-  CalendarIcon,
   DownloadIcon,
+  FolderIcon,
   LocationIcon,
   SocialIcon,
 } from "./icons";
@@ -91,18 +91,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="experience" className="section-block">
-        <div className="section-heading-row">
-          <h2>Experience</h2>
-          <Link
-            className="read-more section-heading-link"
-            href="/work"
-            data-sound="interaction.tap"
-            data-sound-volume="0.95"
-          >
-            View more <ArrowRightIcon />
-          </Link>
-        </div>
+      <section id="experience" className="section-block" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
         <div className="experience-list">
           {site.experience.map((item) => (
             <article
@@ -128,60 +118,55 @@ export default function Home() {
             </article>
           ))}
         </div>
-      </section>
-
-      <section className="section-block blog-section">
-        <h2>Blog</h2>
-        <div className="blog-list">
-          {site.blogs.map((post) => (
-            <article className="blog-row" key={post.title}>
-              <div className="blog-main">
-                <h3>
-                  <Link href={post.href} data-sound="interaction.tap" data-sound-volume="0.85">{post.title}</Link>
-                </h3>
-                <p>{post.description}</p>
-                <div className="blog-date">
-                  <CalendarIcon />
-                  <span>{post.date}</span>
-                </div>
-              </div>
-              <Link className="read-more" href={post.href} data-sound="interaction.tap" data-sound-volume="0.95">
-                Read more <ArrowRightIcon />
-              </Link>
-            </article>
-          ))}
-        </div>
-        <div className="center-action">
-          <Link className="outline-button" href="/blog" data-sound="interaction.tap">
-            Show all blogs
+        <div className="section-action">
+          <Link
+            className="outline-button"
+            href="/work"
+            data-sound="interaction.tap"
+            data-sound-volume="0.95"
+          >
+            Show all work experiences
           </Link>
         </div>
       </section>
 
-      <section id="development" className="section-block cards-section">
-        <h2>Development</h2>
-        <div className="resource-list">
-          {site.development.map((card) => (
-            <a className="resource-card" key={card.title} href={card.href}>
-              <h3>{card.title}</h3>
-              <p>{card.description}</p>
-            </a>
-          ))}
-        </div>
-      </section>
+      <section className="section-block projects-section" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div className="project-list">
+          {projects.map((project) => {
+            const href = `/projects#${project.slug}`;
 
-      <section
-        id="personal"
-        className="section-block cards-section personal-section"
-      >
-        <h2>Personal</h2>
-        <div className="resource-list">
-          {site.personal.map((card) => (
-            <a className="resource-card" key={card.title} href={card.href}>
-              <h3>{card.title}</h3>
-              <p>{card.description}</p>
-            </a>
-          ))}
+            return (
+              <article className="project-row project-preview" key={project.slug}>
+                <div>
+                  <h3>
+                    <Link href={href} data-sound="interaction.tap" data-sound-volume="0.85">
+                      {project.title}
+                    </Link>
+                  </h3>
+                  <p>{project.summary}</p>
+                  <div className="project-meta">
+                    <FolderIcon />
+                    <span>{project.kicker} · {project.status}</span>
+                  </div>
+                </div>
+                <Link
+                  className="read-more"
+                  href={href}
+                  aria-label={`Read more about ${project.title}`}
+                  data-sound="interaction.tap"
+                  data-sound-volume="0.95"
+                >
+                  Read more <ArrowRightIcon />
+                </Link>
+              </article>
+            );
+          })}
+        </div>
+        <div className="section-action">
+          <Link className="outline-button" href="/projects" data-sound="interaction.tap">
+            Show all projects
+          </Link>
         </div>
       </section>
 

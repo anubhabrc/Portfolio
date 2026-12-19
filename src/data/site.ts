@@ -15,22 +15,16 @@ export type WorkTechnology = {
   markColor?: string;
 };
 
+type WorkHighlight = string | {
+  beforeLink: string;
+  linkLabel: string;
+  linkHref: string;
+  afterLink: string;
+};
+
 export type WorkExperienceDetail = ExperienceItem & {
   technologies: WorkTechnology[];
-  highlights: string[];
-};
-
-export type BlogItem = {
-  title: string;
-  description: string;
-  date: string;
-  href: string;
-};
-
-export type ResourceCard = {
-  title: string;
-  description: string;
-  href: string;
+  highlights: WorkHighlight[];
 };
 
 export const site = {
@@ -83,104 +77,41 @@ export const site = {
       location: "Bangalore, India (Remote)",
     },
   ] satisfies ExperienceItem[],
-  blogs: [
-    {
-      title: "A product note worth sharing",
-      description:
-        "A compact place for observations, experiments, and things I am learning.",
-      date: "Coming soon",
-      href: "/blog",
-    },
-    {
-      title: "How I think about messy problems",
-      description:
-        "From ambiguity to a smaller, testable problem worth solving.",
-      date: "Coming soon",
-      href: "/blog",
-    },
-    {
-      title: "Building, breaking, learning",
-      description:
-        "Notes from making products and prototypes with code and AI.",
-      date: "Coming soon",
-      href: "/blog",
-    },
-  ] satisfies BlogItem[],
-  development: [
-    {
-      title: "Gears",
-      description:
-        "Tools, devices, software, and systems I use to get work done.",
-      href: "#",
-    },
-    {
-      title: "Setup",
-      description:
-        "My working setup, apps, workflows, and small quality-of-life tweaks.",
-      href: "#",
-    },
-    {
-      title: "Notes",
-      description:
-        "Technical notes, product frameworks, snippets, and things worth keeping.",
-      href: "#",
-    },
-  ] satisfies ResourceCard[],
-  personal: [
-    {
-      title: "Books",
-      description:
-        "Books that have influenced how I think, work, and see people.",
-      href: "#",
-    },
-    {
-      title: "Movies",
-      description:
-        "Films and shows I keep returning to, recommending, or thinking about.",
-      href: "#",
-    },
-  ] satisfies ResourceCard[],
   quote: {
     text: "You have a right to perform your prescribed duty, but you are not entitled to the fruits of actions.",
     source: "Bhagavad Gita",
   },
 };
 
-export const workItems = [
+export const projects = [
   {
+    slug: "emergency-mode",
     kicker: "Product case study",
     title: "Emergency Mode for digital healthcare",
+    summary: "A healthcare case study on ambulance dispatch and hospital readiness.",
     description:
       "A future-facing case study on ambulance discovery, dispatch, patient context, hospital readiness, and the journey after admission.",
     status: "Drafting",
   },
   {
+    slug: "super-pins",
     kicker: "Product experiment",
     title: "Super Pins",
+    summary: "A visual moodboard concept for collecting expressive stickers and inspiration.",
     description:
       "A visual moodboard concept built around expressive stickers, aesthetics, collections, and future social integrations.",
     status: "Exploring",
   },
   {
+    slug: "splitbot",
     kicker: "AI prototype",
     title: "Splitbot",
+    summary: "An AI prototype for splitting shared expenses through natural conversation.",
     description:
       "A conversational expense-splitting prototype and a sandbox for experimenting with AI-first interaction patterns.",
     status: "Prototype",
   },
 ];
-
-export const allBlogItems = [
-  ...site.blogs,
-  {
-    title: "Why a portfolio should feel like a person, not a résumé",
-    description:
-      "A note about mixing product work, code, taste, media, and personal interests in one place.",
-    date: "Idea",
-    href: "#",
-  },
-];
-
 
 export const workExperienceDetails: WorkExperienceDetail[] = [
   {
@@ -200,10 +131,15 @@ export const workExperienceDetails: WorkExperienceDetail[] = [
       { name: "REST APIs", mark: "API", color: "#F97316" },
     ],
     highlights: [
-      "Led frontend delivery for NSDL's unified FPI–FVCI platform, building multi-step registration flows, role-based dashboards, validations, and digital-signing journeys.",
-      "Worked across maker-checker workflows, renewal and transaction-upload modules, submit-preview flows, master-data mapping, and complex nested form states.",
-      "Improved one critical frontend process from roughly three minutes to about three seconds by reworking the implementation and data flow.",
-      "Worked directly with backend teams, senior managers, and client stakeholders while taking ownership of frontend execution and issue resolution.",
+      {
+        beforeLink: "Led a 3-person team to deliver NSDL’s unified FPI-FVCI investor registration platform (",
+        linkLabel: "fpi.nsdl.com",
+        linkHref: "http://fpi.nsdl.com",
+        afterLink: "), used by 12k+ foreign investors, revamping their legacy portal.",
+      },
+      "Drove product execution from requirement discussions through production delivery, translating business requirements into implementation plans and aligning client/vendor engineering, testing and business stakeholders.",
+      "Owned UI/UX decisions for roughly 70% of screens, extending the supplied design language (for a few key pages) across forms, dialogs, reports, and entire workflows.",
+      "Oversaw delivery of core features including multi-step forms, role-based access control and audit trails, while contributing hands-on frontend development across form pages like Annexure and modules including Exemption, Renewal and User Management.",
     ],
   },
   {

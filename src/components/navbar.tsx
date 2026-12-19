@@ -9,18 +9,16 @@ import { usePortfolioSound } from './sound-feedback';
 const navItems = [
   { label: 'Home', href: '/' },
   { label: 'Work', href: '/work' },
-  { label: 'Blog', href: '/blog' },
+  { label: 'Projects', href: '/projects' },
   { label: 'Resume', href: '/resume' },
 ];
 
 const searchItems = [
-  { label: 'Home', description: 'Profile, experience, notes and personal links', href: '/' },
-  { label: 'Work', description: 'Projects and case studies', href: '/work' },
-  { label: 'Blog', description: 'Writing and notes', href: '/blog' },
+  { label: 'Home', description: 'Profile, experience and projects', href: '/' },
+  { label: 'Work', description: 'Companies and roles', href: '/work' },
+  { label: 'Projects', description: 'Case studies, experiments and prototypes', href: '/projects' },
   { label: 'Resume', description: 'View and download my resume', href: '/resume' },
   { label: 'Experience', description: 'Jump to work experience', href: '/#experience' },
-  { label: 'Development', description: 'Tools, setup and working notes', href: '/#development' },
-  { label: 'Personal', description: 'Books, movies and other interests', href: '/#personal' },
 ];
 
 function subscribeToPlatform() {
