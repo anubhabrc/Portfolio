@@ -707,11 +707,8 @@ a {
   font-style: italic;
 }
 
-.site-footer {
-  border-top: 1px solid var(--border);
-}
-
 .footer-inner {
+  border-top: 1px solid var(--border);
   padding: 46px 0 50px;
 }
 
