@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { projects, site } from "@/data/site";
+import { projects, site, workExperienceDetails } from "@/data/site";
 import {
   ArrowRightIcon,
   DownloadIcon,
@@ -94,7 +94,7 @@ export default function Home() {
       <section id="experience" className="section-block" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Experience</h2>
         <div className="experience-list">
-          {site.experience.map((item) => (
+          {workExperienceDetails.map((item) => (
             <article
               className="experience-row"
               key={`${item.company}-${item.role}`}

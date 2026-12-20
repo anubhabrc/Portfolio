@@ -1105,6 +1105,11 @@ button.social-square {
   letter-spacing: -0.012em;
 }
 
+.work-company-line h2 a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .work-experience-main > p,
 .work-experience-time p {
   margin: 4px 0 0;

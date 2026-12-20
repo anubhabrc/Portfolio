@@ -23,6 +23,7 @@ type WorkHighlight = string | {
 };
 
 export type WorkExperienceDetail = ExperienceItem & {
+  companyUrl?: string;
   technologies: WorkTechnology[];
   highlights: WorkHighlight[];
 };
@@ -56,27 +57,6 @@ export const site = {
       color: "#EA4335",
     },
   ],
-  experience: [
-    {
-      company: "Oneture Technologies",
-      role: "Associate Software Engineer",
-      period: "January 2025 – Present",
-      location: "Mumbai, India (On-Site)",
-      current: true,
-    },
-    {
-      company: "Independent Projects",
-      role: "Product, AI & software experiments",
-      period: "2025 – Present",
-      location: "Bangalore, India (Remote)",
-    },
-    {
-      company: "Learning in Public",
-      role: "Case studies, prototypes & writing",
-      period: "Ongoing",
-      location: "Bangalore, India (Remote)",
-    },
-  ] satisfies ExperienceItem[],
   quote: {
     text: "You have a right to perform your prescribed duty, but you are not entitled to the fruits of actions.",
     source: "Bhagavad Gita",
@@ -143,42 +123,24 @@ export const workExperienceDetails: WorkExperienceDetail[] = [
     ],
   },
   {
-    company: "Independent Projects",
-    role: "Product, AI & software experiments",
-    period: "2025 – Present",
-    location: "Bangalore, India (Remote)",
-    technologies: [
-      { name: "Next.js", mark: "N", color: "#111111" },
-      { name: "React", mark: "⚛", color: "#61DAFB", markColor: "#062B36" },
-      { name: "TypeScript", mark: "TS", color: "#3178C6" },
-      { name: "Python", mark: "Py", color: "#3776AB" },
-      { name: "FastAPI", mark: "⚡", color: "#009688" },
-      { name: "Tailwind", mark: "≈", color: "#06B6D4" },
-      { name: "Figma", mark: "F", color: "#F24E1E" },
-      { name: "Vercel", mark: "▲", color: "#111111" },
-    ],
+    company: "Spacenos",
+    role: "Frontend Lead Intern",
+    period: "January 2024 – April 2024",
+    location: "India (Remote)",
+    technologies: [],
     highlights: [
-      "Exploring product concepts that combine software, AI, interface design, and practical user problems rather than staying inside a single role or discipline.",
-      "Building Super Split as a conversational expense-splitting and financial-assistant concept, with AI-first interaction patterns and a WhatsApp-native product direction.",
-      "Developing Super Pins as a visual collection and moodboard product, with room for richer social, discovery, and Pinterest-style integrations later.",
-      "Using these projects as working product case studies: defining the problem, shaping flows, prototyping, building, testing assumptions, and documenting decisions.",
+      "Acted as product manager and frontend lead, handling client projects. Took two client projects live, including a brand identity site for an IT consulting firm and an online gemstore reseller.",
     ],
   },
   {
-    company: "Learning in Public",
-    role: "Case studies, prototypes & writing",
-    period: "Ongoing",
-    location: "Bangalore, India (Remote)",
-    technologies: [
-      { name: "Figma", mark: "F", color: "#F24E1E" },
-      { name: "Notion", mark: "N", color: "#111111" },
-      { name: "Next.js", mark: "N", color: "#111111" },
-      { name: "Markdown", mark: "M", color: "#6B7280" },
-    ],
+    company: "StepOut",
+    companyUrl: "https://www.stepout.ai/",
+    role: "Frontend Developer Intern",
+    period: "August 2022 – December 2022",
+    location: "India (Remote)",
+    technologies: [],
     highlights: [
-      "Turning product observations, technical learnings, and experiments into concise notes and portfolio-ready case studies.",
-      "Developing an Emergency Mode healthcare case study around ambulance booking, dispatch, patient context, hospital readiness, and the journey after admission.",
-      "Using writing and prototypes to make thinking visible: what problem is being solved, why a decision was made, what changed, and what should be tested next.",
+      "Led the development of StepOut's primary landing website. Collaborated closely with the design team to propose well-received UI and UX-focused design improvements that were later implemented. Scaled the site to attract 100–150 unique visitors daily post-launch, increasing their total digital engagement by 100%.",
     ],
   },
 ];

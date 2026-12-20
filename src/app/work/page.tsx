@@ -1,6 +1,7 @@
 import SiteFrame from '@/components/site-frame';
 import { /* site, */ workExperienceDetails } from '@/data/site';
 
+/*
 function TechBadge({ name, mark, color, markColor }: { name: string; mark: string; color: string; markColor?: string }) {
   return (
     <span className="tech-badge" title={name} aria-label={name}>
@@ -10,6 +11,7 @@ function TechBadge({ name, mark, color, markColor }: { name: string; mark: strin
     </span>
   );
 }
+*/
 
 export default function WorkPage() {
   return (
@@ -26,7 +28,13 @@ export default function WorkPage() {
               <div className="work-experience-header">
                 <div className="work-experience-main">
                   <div className="work-company-line">
-                    <h2>{item.company}</h2>
+                    <h2>
+                      {item.companyUrl ? (
+                        <a href={item.companyUrl}>{item.company}</a>
+                      ) : (
+                        item.company
+                      )}
+                    </h2>
                     {item.current && (
                       <span className="working-pill">
                         <i />
@@ -45,14 +53,14 @@ export default function WorkPage() {
 
               <div className="work-experience-divider" />
 
-              <div className="work-detail-block">
+              {/* <div className="work-detail-block">
                 <h3>Tools &amp; Tech</h3>
                 <div className="tech-badges" aria-label={`Tools and tech used at ${item.company}`}>
                   {item.technologies.map((tech) => (
                     <TechBadge key={tech.name} {...tech} />
                   ))}
                 </div>
-              </div>
+              </div> */}
 
               <div className="work-detail-block work-done-block">
                 <h3>What I&apos;ve done</h3>
