@@ -273,8 +273,7 @@ a {
 
 .hero h1,
 .section-block h2,
-.page-heading h1,
-.resume-section h2 {
+.page-heading h1 {
   margin: 0;
   font-weight: 720;
   letter-spacing: -0.025em;
@@ -457,8 +456,7 @@ a {
   scroll-margin-top: 96px;
 }
 
-.section-block h2,
-.resume-section h2 {
+.section-block h2 {
   font-size: 23px;
   line-height: 1.2;
   margin-bottom: 18px;
@@ -530,8 +528,7 @@ a {
 
 .experience-row p,
 .project-row p,
-.page-intro,
-.resume-copy {
+.page-intro {
   color: var(--muted);
 }
 
@@ -553,8 +550,7 @@ a {
   margin-top: 1px;
 }
 
-.working-pill,
-.status-pill {
+.working-pill {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -870,15 +866,6 @@ button.social-square {
   margin-bottom: 38px;
 }
 
-.eyebrow,
-.work-kicker {
-  margin: 0 0 7px;
-  color: var(--muted);
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-
 .page-heading h1 {
   font-size: 38px;
   line-height: 1.1;
@@ -892,59 +879,6 @@ button.social-square {
 
 .page-intro p {
   margin: 0;
-}
-
-.work-grid {
-  display: grid;
-  gap: 12px;
-}
-
-.work-card {
-  padding: 20px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
-}
-
-.work-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-
-.work-index {
-  color: var(--muted);
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 12px;
-}
-
-.status-pill {
-  padding: 4px 8px;
-  border: 1px solid var(--border);
-  color: var(--muted-strong);
-  background: var(--soft);
-}
-
-.work-card h2 {
-  margin: 0;
-  font-size: 23px;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-}
-
-.work-card > p:not(.work-kicker) {
-  margin: 9px 0 18px;
-  color: var(--muted);
-}
-
-.text-link {
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--muted-strong);
-  cursor: default;
 }
 
 .full-project-list {
@@ -1452,8 +1386,7 @@ button.social-square {
     scroll-margin-top: 95px;
   }
 
-  .section-block h2,
-  .resume-section h2 {
+  .section-block h2 {
     font-size: 23.5px;
     margin-bottom: 18.25px;
   }
@@ -1481,8 +1414,7 @@ button.social-square {
     font-size: 15.25px;
   }
 
-  .working-pill,
-  .status-pill {
+  .working-pill {
     gap: 6.1px;
     border-radius: 6.1px;
     font-size: 12.25px;
@@ -1659,12 +1591,6 @@ button.social-square {
     margin-bottom: 37.5px;
   }
 
-  .eyebrow,
-  .work-kicker {
-    margin: 0 0 7.1px;
-    font-size: 12.25px;
-  }
-
   .page-heading h1 {
     font-size: 37.5px;
   }
@@ -1673,36 +1599,6 @@ button.social-square {
     max-width: 576px;
     margin-top: 12.25px;
     font-size: 16.25px;
-  }
-
-  .work-grid {
-    gap: 12.25px;
-  }
-
-  .work-card {
-    padding: 20.5px;
-    border-radius: 12.25px;
-  }
-
-  .work-card-top {
-    gap: 12.25px;
-    margin-bottom: 20.5px;
-  }
-
-  .work-index {
-    font-size: 12.25px;
-  }
-
-  .status-pill {
-    padding: 4.1px 8.1px;
-  }
-
-  .work-card h2 {
-    font-size: 23.5px;
-  }
-
-  .work-card > p:not(.work-kicker) {
-    margin: 9.1px 0 18.25px;
   }
 
   .full-project-list {
@@ -1847,8 +1743,7 @@ button.social-square {
     margin-top: 52px;
   }
 
-  .section-block h2,
-  .resume-section h2 {
+  .section-block h2 {
     font-size: 28px;
     margin-bottom: 28px;
   }
@@ -2010,14 +1905,6 @@ button.social-square {
 
   .inner-page {
     padding-top: 52px;
-  }
-
-  .work-card {
-    padding: 18px;
-  }
-
-  .work-card h2 {
-    font-size: 24px;
   }
 
   .full-project-list .project-row {
