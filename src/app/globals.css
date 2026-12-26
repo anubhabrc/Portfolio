@@ -1763,6 +1763,12 @@ button.social-square {
     min-height: 72px;
   }
 
+  /* Match the side margins so the glass does not cause sideways scroll. */
+  .nav-inner::before {
+    left: -17px;
+    right: -17px;
+  }
+
   .nav-links {
     gap: 24px;
   }
@@ -2134,6 +2140,11 @@ button.social-square {
   .content-column,
   .footer-inner {
     width: calc(100% - 28px);
+  }
+
+  .nav-inner::before {
+    left: -14px;
+    right: -14px;
   }
 
   .nav-links {
