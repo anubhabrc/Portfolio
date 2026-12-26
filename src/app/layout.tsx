@@ -16,9 +16,23 @@ const hanken = localFont({
   variable: "--font-hanken",
 });
 
+const title = `${site.name} — Portfolio`;
+
 export const metadata: Metadata = {
-  title: `${site.name} — Portfolio`,
+  metadataBase: new URL(site.url),
+  title,
   description: site.bio,
+  openGraph: {
+    type: "website",
+    siteName: site.name,
+    title,
+    description: site.bio,
+    images: [{ url: site.avatar, width: 512, height: 512, alt: site.name }],
+  },
+  twitter: {
+    card: "summary",
+    creator: "@anubhabrc",
+  },
 };
 
 export default function RootLayout({

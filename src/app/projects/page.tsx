@@ -1,12 +1,11 @@
 import type { Metadata } from 'next';
 import PageHeading from '@/components/page-heading';
 import SiteFrame from '@/components/site-frame';
-import { projects, site } from '@/data/site';
+import { projects } from '@/data/site';
 
 const description = 'Product case studies, experiments, and prototypes.';
 
 export const metadata: Metadata = {
-  title: `Projects — ${site.name}`,
   description,
 };
 

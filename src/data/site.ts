@@ -30,8 +30,10 @@ export type WorkExperienceDetail = ExperienceItem & {
 
 export const site = {
   name: "Anubhab Roy Chowdhury",
-  shortName: "Anubhab",
-  url: "https://your-domain.com",
+  // Vercel provides the production domain at build time, so a custom domain is picked up on the next deploy.
+  url: process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000",
   email: "anubhabrc4work@gmail.com",
   location: "Mumbai, India",
   headline: "Product Curious.",
