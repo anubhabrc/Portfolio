@@ -40,13 +40,13 @@ export const site = {
   socials: [
     {
       label: "X",
-      href: "#",
+      href: "https://x.com/anubhabrc",
       icon: "x",
       color: "#111111",
     },
     {
       label: "LinkedIn",
-      href: "#",
+      href: "https://www.linkedin.com/in/anubhabrc/",
       icon: "linkedin",
       color: "#0A66C2",
     },
