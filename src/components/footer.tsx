@@ -40,6 +40,8 @@ export default function Footer() {
                   <a
                     key={item.label}
                     href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label={item.label}
                     className="social-square"
                     style={{ color: item.color }}

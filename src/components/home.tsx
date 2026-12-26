@@ -20,7 +20,8 @@ export default function Home() {
             alt={`${site.name} pixel avatar`}
             width={104}
             height={104}
-            priority
+            loading="eager"
+            fetchPriority="high"
             className="avatar"
           />
           <div className="hero-copy">
@@ -80,6 +81,8 @@ export default function Home() {
               <a
                 key={social.label}
                 href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={social.label}
                 title={social.label}
                 style={{ color: social.color }}
